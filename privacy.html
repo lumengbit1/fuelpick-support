@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FuelPick Privacy Policy</title>
+  <meta name="description" content="How FuelPick handles your location and data.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="FuelPick app icon">
+    <h1>Privacy Policy</h1>
+    <p>Last updated 1 December 2026</p>
+    <nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="zh/privacy.html" lang="zh-Hans">中文</a></nav>
+  </header>
+  <main>
+    <p>FuelPick ("the app") shows Australian drivers which nearby service station is the best value. It is developed by Meng Lu ("we", "us"). This policy explains what information the app uses, where it goes and the choices you have. In short: <strong>there is no account, your exact location stays on your device, and usage statistics can be turned off.</strong></p>
+
+    <h2>No account, no personal details</h2>
+    <p>FuelPick has no sign-in. We do not ask for or collect your name, email address, phone number or any other contact details. If you email us, we use your email only to reply.</p>
+
+    <h2>Location</h2>
+    <p>With your permission, the app uses your location while you use it to find nearby stations, work out which state you are in and calculate distances. You can instead choose a city yourself in Settings &gt; Location.</p>
+    <ul>
+      <li>Your <strong>exact location stays on your device</strong>. Distances and rankings are calculated on the device.</li>
+      <li>To fetch prices, the app sends our server only a <strong>rough position rounded to about 1 km</strong>. Our server uses it to answer the request and does not store or log it. Requests are made so that the position never appears in a web address.</li>
+      <li>To work out your state, the app uses Apple's geocoding service, which receives your location under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+      <li>The home screen widget and Siri use a rough position (about 1 km) and your preferences, saved on your device.</li>
+      <li>When you tap Navigate, only the station's position is passed to Apple Maps or Google Maps; your location is not sent by FuelPick.</li>
+    </ul>
+
+    <h2>Settings saved on your device</h2>
+    <p>Your fuel type, tank size, fuel consumption, favourite stations, membership setting and the last prices you viewed (for offline use) are stored only on your device.</p>
+
+    <h2>Usage statistics and crash reports</h2>
+    <p>The app uses Google Firebase Analytics to understand how features are used, and Firebase Crashlytics to find and fix crashes. This is <strong>on by default and you can turn it off at any time</strong> in Settings &gt; Share usage analytics. When you turn it off, collection stops.</p>
+    <p>When it is on, the app sends:</p>
+    <ul>
+      <li>actions, such as "recommendation shown" or "navigate tapped";</li>
+      <li>coarse values in ranges, such as the distance band to the recommended station or the size of the saving, and your state;</li>
+      <li>app and device information, such as app version, iOS version and device model;</li>
+      <li>an app-instance identifier created by Firebase;</li>
+      <li>if the app crashes, a crash report: where in the app's code the crash happened and the device's state at that moment.</li>
+    </ul>
+    <p>Statistics and crash reports <strong>never include</strong> your location, the stations you look at or search for, or any contact details. The finest geographic detail we record is the state. Advertising features are disabled: the app does not collect the advertising identifier, does not track you across other companies' apps or websites, and does not share data with data brokers. Google processes this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; Google may derive an approximate region from your IP address.</p>
+    <p>Some state government data providers may ask for summary usage statistics about the app, such as the number of monthly users in their state. These are totals only and contain no personal information.</p>
+
+    <h2>Price reports</h2>
+    <p>When you tap "Price wrong?" or "Report the pump price", the app sends the station, fuel type and the price you entered. If you report a pump price, the app checks on your device that you are near the station and sends only "near: yes", never your location. Reports are signed with Apple's App Attest so we can reject fake reports; this does not identify you.</p>
+    <p>To limit abuse, our server keeps a code derived from your network address or app key that changes every day. It cannot be used to identify you, and it is deleted after 2 days, together with driver price reports. "Price wrong?" reports are kept without that code to help us check the data. Reports are never shown to other users with any information about who sent them.</p>
+
+    <h2>Notifications (optional)</h2>
+    <p>FuelPick asks for notification permission only when you tap "Notify me when it launches" or turn on price rise alerts. Our server then stores your device's push notification token together with only the state, fuel type, language and app environment needed to send the right alert. It does not store your location or link the token to you. The record is deleted when you turn alerts off, when the notification is no longer needed, or when Apple reports the token is no longer valid. Notifications are delivered by Apple Push Notification service.</p>
+
+    <h2>Ratings</h2>
+    <p>The app may occasionally ask the system to show Apple's rating prompt. Ratings and reviews are handled by Apple.</p>
+
+    <h2>Service providers</h2>
+    <ul>
+      <li><strong>Supabase</strong> hosts our server and database (fuel prices, stations, price reports and notification tokens as described above).</li>
+      <li><strong>Google Firebase</strong> provides usage statistics and crash reports.</li>
+      <li><strong>Apple</strong> provides geocoding, maps, push notifications and App Attest.</li>
+    </ul>
+    <p>We do not sell your information and do not share it with anyone else, except where required by law.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>Data on your device stays there until you change it or delete the app; deleting the app removes it. Price report codes and driver reports are deleted after 2 days; notification tokens as described above. Analytics data held by Google is kept according to Google Analytics retention settings, and crash reports for 90 days. Because we do not know who you are, we usually cannot find data about a particular person, but you can contact us with any request about your information.</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children and does not knowingly collect personal information from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change how the app handles information, we will update this page and the date above.</p>
+
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Questions about privacy? Email us:</p>
+      <a href="mailto:fuelpick.support@gmail.com?subject=FuelPick%20privacy">fuelpick.support@gmail.com</a>
+    </div>
+  </main>
+  <footer>FuelPick · <a href="index.html">Support</a> · <a href="mailto:fuelpick.support@gmail.com">fuelpick.support@gmail.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FuelPick 隐私政策</title>
+  <meta name="description" content="FuelPick 如何处理你的位置和数据。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <img src="../icon.png" alt="FuelPick 图标">
+    <h1>隐私政策</h1>
+    <p>最后更新：2026 年 12 月 1 日</p>
+    <nav><a href="index.html">帮助</a><a href="privacy.html">隐私政策</a><a href="../privacy.html" lang="en">English</a></nav>
+  </header>
+  <main>
+    <p>FuelPick（"本 App"）告诉澳洲司机附近哪个油站最划算，由 Meng Lu（"我们"）开发。本政策说明 App 使用哪些信息、这些信息去往哪里，以及你可以做的选择。简单来说：<strong>无需账号，你的精确位置只留在设备上，使用统计可以随时关闭。</strong></p>
+    <p class="muted">本页为英文版的中文翻译，如有不一致，以<a href="../privacy.html">英文版</a>为准。</p>
+
+    <h2>无需账号，不收集个人信息</h2>
+    <p>FuelPick 没有登录。我们不会要求或收集你的姓名、邮箱、电话或其他联系方式。如果你给我们发邮件，我们只用你的邮箱回复你。</p>
+
+    <h2>位置</h2>
+    <p>在你允许后，App 在使用期间用你的位置查找附近油站、判断你所在的州并计算距离。你也可以在 设置 &gt; 位置 中自己选择城市。</p>
+    <ul>
+      <li>你的<strong>精确位置只留在设备上</strong>，距离和排序都在设备上计算。</li>
+      <li>获取价格时，App 只向我们的服务器发送<strong>取整到约 1 公里的大致位置</strong>。服务器只用它来响应请求，不保存也不记录。请求方式保证位置不会出现在网址中。</li>
+      <li>判断所在州时，App 使用 Apple 的地理编码服务，Apple 会依据 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>接收你的位置。</li>
+      <li>主屏幕小组件和 Siri 使用保存在你设备上的大致位置（约 1 公里）和偏好设置。</li>
+      <li>点"导航"时，只把油站的位置传给 Apple 地图或 Google 地图，FuelPick 不发送你的位置。</li>
+    </ul>
+
+    <h2>保存在设备上的设置</h2>
+    <p>你的油品、油箱容量、油耗、收藏的油站、会员设置以及最近查看的价格（用于离线显示）只保存在你的设备上。</p>
+
+    <h2>使用统计和崩溃报告</h2>
+    <p>App 使用 Google Firebase Analytics 了解功能的使用情况，使用 Firebase Crashlytics 发现和修复崩溃。此功能<strong>默认开启，你可以随时在 设置 &gt; 共享使用数据分析 中关闭</strong>，关闭后即停止收集。</p>
+    <p>开启时，App 会发送：</p>
+    <ul>
+      <li>操作，例如"显示推荐""点击导航"；</li>
+      <li>分段的大致数值，例如到推荐油站的距离区间、可省金额区间，以及你所在的州；</li>
+      <li>App 和设备信息，例如 App 版本、iOS 版本、设备型号；</li>
+      <li>Firebase 生成的 App 实例标识；</li>
+      <li>如果 App 崩溃，会发送崩溃报告：崩溃发生在 App 代码的哪个位置，以及当时的设备状态。</li>
+    </ul>
+    <p>统计数据和崩溃报告<strong>从不包含</strong>你的位置、你查看或搜索的油站，或任何联系方式。我们记录的最细地理信息是州。广告功能已关闭：App 不收集广告标识符，不跨其他公司的 App 或网站追踪你，也不与数据经纪商共享数据。Google 依据 <a href="https://policies.google.com/privacy">Google 隐私政策</a>处理这些数据，Google 可能根据你的 IP 地址推断大致地区。</p>
+    <p>部分州政府数据提供方可能要求提供 App 的汇总使用统计，例如某州每月的用户数。这些统计只包含总数，不含任何个人信息。</p>
+
+    <h2>价格反馈</h2>
+    <p>点"价格不对？"或"报告油价牌价格"时，App 会发送油站、油品和你输入的价格。报告油价牌价格时，App 在设备上确认你在油站附近，只发送"在附近：是"，从不发送你的位置。报告使用 Apple App Attest 签名，以便我们拒绝伪造的报告，这不会识别你的身份。</p>
+    <p>为防止滥用，服务器会保存一个由你的网络地址或 App 密钥生成、每天变化的代码。它无法用来识别你，并且会在 2 天后删除，司机价格报告也在 2 天后删除。"价格不对？"反馈在去掉该代码后保留，用于核对数据。反馈不会连同任何发送者信息显示给其他用户。</p>
+
+    <h2>通知（可选）</h2>
+    <p>只有在你点"上线时通知我"或打开涨价提醒时，FuelPick 才会请求通知权限。之后服务器会保存你设备的推送令牌，以及发送正确提醒所需的州、油品、语言和 App 环境，不保存你的位置，也不把令牌和你的身份关联。关闭提醒、通知不再需要或 Apple 告知令牌失效时，记录即被删除。通知通过 Apple 推送通知服务发送。</p>
+
+    <h2>评分</h2>
+    <p>App 偶尔可能请求系统显示 Apple 的评分提示。评分和评论由 Apple 处理。</p>
+
+    <h2>服务提供方</h2>
+    <ul>
+      <li><strong>Supabase</strong>：托管我们的服务器和数据库（油价、油站、价格反馈和上述推送令牌）。</li>
+      <li><strong>Google Firebase</strong>：提供使用统计和崩溃报告。</li>
+      <li><strong>Apple</strong>：提供地理编码、地图、推送通知和 App Attest。</li>
+    </ul>
+    <p>我们不出售你的信息，除法律要求外也不与其他任何人共享。</p>
+
+    <h2>数据保留和删除</h2>
+    <p>设备上的数据会一直保留，直到你修改或删除 App；删除 App 即删除这些数据。价格反馈代码和司机报告在 2 天后删除，推送令牌按上文所述删除。Google 持有的统计数据按 Google Analytics 的保留设置保存，崩溃报告保存 90 天。由于我们不知道你是谁，通常无法找到某个人的数据，但你可以就你的信息随时联系我们。</p>
+
+    <h2>儿童</h2>
+    <p>本 App 不面向儿童，也不会有意收集儿童的个人信息。</p>
+
+    <h2>政策变更</h2>
+    <p>如果 App 处理信息的方式发生变化，我们会更新本页和上方日期。</p>
+
+    <h2>联系我们</h2>
+    <div class="contact">
+      <p>有隐私方面的问题？请发邮件：</p>
+      <a href="mailto:fuelpick.support@gmail.com?subject=FuelPick%20privacy">fuelpick.support@gmail.com</a>
+    </div>
+  </main>
+  <footer>FuelPick · <a href="index.html">帮助</a> · <a href="mailto:fuelpick.support@gmail.com">fuelpick.support@gmail.com</a></footer>
+</body>
+</html>
